@@ -2,9 +2,10 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { main } from '../src/cli.mjs';
 
-test('the candidate regression in the priority slice holds the release', async () => {
-    const report = await main('gate');
-    assert.ok(report.aggregate.delta > 0);
-    assert.equal(report.decision.state, 'hold');
-    assert.ok(report.decision.blockers.some(entry=>entry.segment==='priority' && entry.reason==='quality_regression'));
+test('a verbatim quote for a different requirement does not support the current grade', async () => {
+    const states = await main('audit');
+    assert.equal(states.find(row=>row.id==='valid').state,'usable');
+    const swapped = states.find(row=>row.id==='swapped');
+    assert.equal(swapped.state,'needs_review');
+    assert.ok(swapped.criteria.every(item=>!item.usable));
 });

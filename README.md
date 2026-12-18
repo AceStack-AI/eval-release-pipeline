@@ -15,6 +15,6 @@ The CLI reads the frozen files in `fixtures/`. It writes JSON reports with stabl
 
 The pinned challenge and its success criteria are available from [AceStack AI](https://acestack.ai/repository-interview). Only the selected regression fails on the starter. Run `node --test test/smoke.test.mjs` to verify unrelated flows.
 
-## Challenge · Stop a release on a deteriorating cohort
+## Challenge · Tie grader citations to the requirements they support
 
-The aggregate report improves, but the priority cohort regresses. Apply the comparison and evidence policy to each required slice as well as the aggregate. Preserve absent or ambiguous labels as exclusions from paired accuracy. Keep them visible as missing evidence. A slice with no meaningful paired comparison must remain blocked. Show one boundary case and one small-cohort regression.
+A grader attaches exact quotations to high marks. The audit accepts swapped passages even when they support a different requirement. Use the stipulated evidence spans to check whether an awarded criterion has support. Keep valid shared evidence and honest partial credit. Missing, incorrect or unrelated citations must trigger review with an observable reason. Add a counterexample and show how your audit deals with a conflicting number.
