@@ -1,0 +1,8 @@
+{
+  "requiredSegments": [
+    "standard",
+    "priority"
+  ],
+  "minimumComparable": 2,
+  "minDelta": 0
+}

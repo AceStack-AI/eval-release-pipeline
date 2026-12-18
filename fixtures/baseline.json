@@ -1,0 +1,42 @@
+[
+  {
+    "caseId": "s1",
+    "decision": false
+  },
+  {
+    "caseId": "s2",
+    "decision": false
+  },
+  {
+    "caseId": "s3",
+    "decision": true
+  },
+  {
+    "caseId": "s4",
+    "decision": false
+  },
+  {
+    "caseId": "s5",
+    "decision": false
+  },
+  {
+    "caseId": "s6",
+    "decision": false
+  },
+  {
+    "caseId": "s7",
+    "decision": true
+  },
+  {
+    "caseId": "s8",
+    "decision": true
+  },
+  {
+    "caseId": "p1",
+    "decision": true
+  },
+  {
+    "caseId": "p2",
+    "decision": false
+  }
+]

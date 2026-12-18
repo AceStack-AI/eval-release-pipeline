@@ -1,0 +1,98 @@
+[
+  {
+    "id": "valid",
+    "answer": "Freeze the March split before review. Escalate at two or more mismatches.",
+    "requirements": [
+      {
+        "id": "split",
+        "supported": [
+          {
+            "start": 0,
+            "end": 37,
+            "quote": "Freeze the March split before review."
+          }
+        ]
+      },
+      {
+        "id": "threshold",
+        "supported": [
+          {
+            "start": 38,
+            "end": 73,
+            "quote": "Escalate at two or more mismatches."
+          }
+        ]
+      }
+    ],
+    "grade": {
+      "split": {
+        "awarded": true,
+        "citations": [
+          {
+            "start": 0,
+            "end": 37,
+            "quote": "Freeze the March split before review."
+          }
+        ]
+      },
+      "threshold": {
+        "awarded": true,
+        "citations": [
+          {
+            "start": 38,
+            "end": 73,
+            "quote": "Escalate at two or more mismatches."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "swapped",
+    "answer": "Freeze the March split before review. Escalate at two or more mismatches.",
+    "requirements": [
+      {
+        "id": "split",
+        "supported": [
+          {
+            "start": 0,
+            "end": 37,
+            "quote": "Freeze the March split before review."
+          }
+        ]
+      },
+      {
+        "id": "threshold",
+        "supported": [
+          {
+            "start": 38,
+            "end": 73,
+            "quote": "Escalate at two or more mismatches."
+          }
+        ]
+      }
+    ],
+    "grade": {
+      "split": {
+        "awarded": true,
+        "citations": [
+          {
+            "start": 38,
+            "end": 73,
+            "quote": "Escalate at two or more mismatches."
+          }
+        ]
+      },
+      "threshold": {
+        "awarded": true,
+        "citations": [
+          {
+            "start": 0,
+            "end": 37,
+            "quote": "Freeze the March split before review."
+          }
+        ]
+      }
+    }
+  }
+]

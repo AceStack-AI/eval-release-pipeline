@@ -1,0 +1,57 @@
+[
+  {
+    "caseId": "s1",
+    "segment": "standard",
+    "label": true
+  },
+  {
+    "caseId": "s2",
+    "segment": "standard",
+    "label": true
+  },
+  {
+    "caseId": "s3",
+    "segment": "standard",
+    "label": true
+  },
+  {
+    "caseId": "s4",
+    "segment": "standard",
+    "label": false
+  },
+  {
+    "caseId": "s5",
+    "segment": "standard",
+    "label": false
+  },
+  {
+    "caseId": "s6",
+    "segment": "standard",
+    "label": false
+  },
+  {
+    "caseId": "s7",
+    "segment": "standard",
+    "label": true
+  },
+  {
+    "caseId": "s8",
+    "segment": "standard",
+    "label": true
+  },
+  {
+    "caseId": "p1",
+    "segment": "priority",
+    "label": true
+  },
+  {
+    "caseId": "p2",
+    "segment": "priority",
+    "label": false
+  },
+  {
+    "caseId": "p3",
+    "segment": "priority",
+    "label": null
+  }
+]
